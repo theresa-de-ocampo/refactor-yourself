@@ -9,6 +9,6 @@
   "author": "Teriz De Ocampo",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^22.15.3"
+    "@types/node": "^22.19.7"
   }
 }
