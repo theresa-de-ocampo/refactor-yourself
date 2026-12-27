@@ -7,4 +7,11 @@
 
 ## LinkedIn
 
-1. Event Loop ([task](src/02-linked-in/01-event-loop/snippet.ts), [solution](src/02-linked-in/01-event-loop/task.md))
+1. Event Loop ([task](src/02-linked-in/01-event-loop/task.md), [solution](src/02-linked-in/01-event-loop/solution.md))
+
+## Test Dome
+
+### React
+
+1. Mega Store — Discount Logic ([task](src/03-test-dome/01-mega-store/task.md), [solution](src/03-test-dome/01-mega-store/solution/src/App.tsx))
+2. State Hook ([task](src/03-test-dome/02-is-visible/task.md), [solution](src/03-test-dome/02-is-visible/solution.md))
